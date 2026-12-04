@@ -1,4 +1,4 @@
-/* Richard Gilbride — homepage concept. Colours sampled from the 2025 cover: its sky, its black, the teal at its foot. */
+/* Richard Gilbride — homepage concept, V3. Colours sampled from the 2025 cover: its sky, its black, the teal at its foot. */
 @font-face{font-family:"Plex Cond";src:url(../fonts/ibm-plex-sans-condensed-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Plex Cond";src:url(../fonts/ibm-plex-sans-condensed-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Plex Cond";src:url(../fonts/ibm-plex-sans-condensed-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -33,24 +33,15 @@ p{margin:0 0 1em}
 .skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--ink);color:#fff;padding:13px 16px;font:500 16px var(--cond)}
 .skip:focus{top:12px}
 
-/* Header sits in the cover's sky */
-.site-head{background:var(--sky)}
+/* ===== V3 art direction: one night, read like evidence. ■ on the record · ○ remembered later / his own account · ◇ inference or estimate ===== */
+.site-head{background:var(--sky);position:relative;z-index:3}
 .head-row{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:72px}
 .name{font:500 23px/1 var(--cond);color:var(--ink);text-decoration:none;letter-spacing:.01em;padding:11px 0}
 .site-head ul{list-style:none;margin:0;padding:0;display:flex;gap:6px}
 .site-head nav a{display:block;padding:14px 10px;font:400 16px/1 var(--cond);color:var(--ink);text-decoration:none;border-bottom:2px solid transparent}
 .site-head nav a:hover{border-bottom-color:var(--ink)}
-
-/* Opening: the cover's dusk becomes the page's night */
-.opening{background:linear-gradient(180deg,var(--sky) 0,var(--sky-2) calc(100% - 132px),#4f6f91 calc(100% - 80px),#141b21 calc(100% - 28px),var(--night) 100%);padding:20px 0 96px}
-.opening-grid{display:grid;grid-template-columns:280px minmax(0,640px);gap:64px;align-items:start}
-.opening-cover{margin:0 0 -96px;position:relative;z-index:1}
-.opening-cover img{width:280px;box-shadow:0 30px 70px rgba(0,0,0,.42)}
 .eyebrow{font:500 14px/1.4 var(--cond);letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px}
 .eyebrow cite{font-style:normal}
-.opening .eyebrow{color:var(--ink-2);margin-top:8px}
-h1{font-size:64px;letter-spacing:-.012em;color:var(--ink);margin:0 0 22px}
-.lead{font-size:20px;line-height:1.55;color:var(--ink);max-width:31em;margin-bottom:26px}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin:0}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;font:500 17px/1.2 var(--cond);text-decoration:none;border:2px solid transparent;transition:background-color .2s,color .2s}
 .btn span{font-weight:400;opacity:.85}
@@ -58,9 +49,148 @@ h1{font-size:64px;letter-spacing:-.012em;color:var(--ink);margin:0 0 22px}
 .btn-ink:hover{background:#1d3349}
 .btn-line{border-color:var(--ink);color:var(--ink)}
 .btn-line:hover{background:var(--ink);color:#fff}
+.btn-pale{background:#fff;color:var(--ink)}
+.btn-pale:hover{background:var(--pale)}
 .text-link{font:500 17px/1.3 var(--cond);text-underline-offset:4px;text-decoration-thickness:1px;display:inline-block;padding:11px 0}
-.opening .text-link{color:var(--ink)}
 .text-link:hover{text-decoration-thickness:2px}
+/* the three marks, used as a page-wide grammar */
+.m{display:inline-block;width:12px;height:12px;flex:none;vertical-align:-1px}
+.m-rec{background:currentColor}
+.m-later{border:2px solid currentColor;border-radius:50%}
+.m-inf{border:2px dashed var(--lamp);transform:rotate(45deg) scale(.85)}
+
+/* ---- Opening: dusk falls on two times that do not agree ---- */
+.opening{position:relative;overflow:hidden;color:#fff;background:linear-gradient(180deg,var(--sky) 0,#8fb5dc 6%,#48678a 14%,#2a4058 26%,#121c25 54%,var(--night) 86%)}
+.open-stage{max-width:var(--wrap);margin:0 auto;padding:36px var(--gut) 72px;min-height:calc(100vh - 72px);display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-rows:auto 1fr auto auto;gap:0 64px}
+.open-eyebrow{grid-column:1;grid-row:1;font:500 14px/1.4 var(--cond);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin:0}
+.times{grid-column:1;grid-row:2;align-self:center;list-style:none;margin:30px 0 36px;padding:0}
+.t{display:flex;align-items:flex-end;gap:24px}
+.t b{font:500 clamp(118px,15vw,224px)/.84 var(--cond);letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.t-rec b{color:#fff;text-shadow:0 2px 40px rgba(6,9,10,.25)}
+.t-inf{margin:-.04em 0 0 .5em}
+.t-inf b{color:transparent;-webkit-text-stroke:2px var(--lamp)}
+.t small{display:block;font:500 15px/1.35 var(--mono);color:#fff;max-width:13em;padding-bottom:.8em}
+.t small .m{margin-right:8px}
+.t-inf small{color:var(--lamp)}
+.t small i{display:block;font:400 13px/1.45 var(--mono);font-style:normal;color:#d6e1ea;margin-top:6px}
+.open-cover{grid-column:2;grid-row:1/5;align-self:center;margin:0}
+.open-cover img{width:340px;box-shadow:0 40px 90px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.06)}
+.open-foot{grid-column:1;grid-row:4;display:grid;grid-template-columns:minmax(0,32em) auto;gap:20px 40px;align-items:end}
+.opening h1{grid-column:1;grid-row:3;margin:0 0 16px;font-weight:500;color:#fff}
+.h1-name{display:block;font:500 46px/1.02 var(--cond);letter-spacing:-.01em}
+.h1-book{display:block;font:400 22px/1.25 var(--serif);font-style:italic;color:var(--pale);margin-top:6px}
+.open-lead{font-size:18px;line-height:1.55;color:#d6e1ea;margin:0}
+.opening .text-link{color:#fff}
+.opening :focus-visible{outline-color:var(--lamp)}
+.site-head :focus-visible{outline-color:var(--ink)}
+@media (prefers-reduced-motion:no-preference){
+  .t-rec{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+  .t-inf{animation:rise 1s cubic-bezier(.2,.7,.2,1) .5s both}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+
+/* ---- Said then, said later: each witness in two times ---- */
+.then-later{background:linear-gradient(180deg,var(--night),var(--pool));padding:96px 0}
+.then-later h2,.book h2,.musician h2,.author h2{font-size:44px;color:#fff;margin-bottom:14px}
+.section-intro{color:var(--mist);max-width:38em;margin-bottom:40px}
+.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 64px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:6px 0;border-top:1px solid var(--line);padding:24px 0 36px}
+.pair h3{grid-column:1/-1;font-size:22px;color:#fff;margin-bottom:12px}
+.pair .then{padding-right:24px}
+.pair .later{border-left:1px dashed var(--line);padding-left:24px}
+.pair .yr{display:flex;align-items:center;gap:10px;font:500 34px/1 var(--mono);color:#fff;margin:0 0 10px;letter-spacing:-.02em}
+.pair .yr .m{width:11px;height:11px}
+.pair .later .yr{color:var(--pale)}
+.pair .yr.wd{font-size:22px;letter-spacing:0}
+.pair .when{font:400 13px/1.4 var(--mono);color:var(--mist);margin:0 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.pair p:last-child{margin:0;font-size:17px}
+
+/* ---- The book: fourteen chapters, laid out as the book is ---- */
+.book{background:linear-gradient(180deg,var(--pool),var(--deep));padding:96px 0}
+.book-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:72px;align-items:start}
+.book-text>p{max-width:36em}
+.ruler{grid-column:1/-1;margin:8px 0 0;padding-top:28px;border-top:1px solid var(--line)}
+.ruler-ends{display:flex;justify-content:space-between;gap:24px;font:400 13px/1.4 var(--mono);color:var(--lamp);margin:0 0 10px}
+.ruler-ends span:last-child{text-align:right}
+.movements{list-style:none;margin:0;padding:0;display:flex;gap:6px}
+.movements li{flex:var(--n) 1 0;min-width:0}
+.ticks{display:flex;gap:3px;height:34px;margin-bottom:14px}
+.ticks i{flex:1;background:rgba(227,236,244,.18);border-top:2px solid var(--pale)}
+.movements li:last-child .ticks i:last-child{border-top-color:var(--lamp);background:rgba(240,213,138,.16)}
+.mv-n{display:block;font:400 13px/1.5 var(--mono);color:var(--mist)}
+.mv-t{display:block;font:500 21px/1.2 var(--cond);color:#fff;margin:2px 0 6px}
+.mv-d{display:block;font-size:15px;line-height:1.5;color:var(--pale)}
+.edition{border:1px solid var(--line);padding:26px 28px;position:sticky;top:24px}
+.edition h3{font-size:16px;text-transform:uppercase;letter-spacing:.08em;color:var(--mist);margin-bottom:16px}
+.edition dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:0 0 18px;font-size:16px}
+.edition dt{font:400 13px/1.9 var(--mono);color:var(--mist)}
+.edition dd{margin:0;color:#fff}
+.edition-note{font:400 14px/1.5 var(--cond);color:var(--mist);margin:0}
+
+/* ---- The musician: the instruments carry the section ---- */
+.musician{background:var(--slate);padding:96px 0 0}
+.musician .eyebrow{color:var(--mist)}
+.mus-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:72px;align-items:start;margin-top:18px}
+.mus-lead{font-size:23px;line-height:1.5;color:#fff;max-width:30em}
+.burn{margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:16px;line-height:1.55;color:var(--mist);max-width:34em}
+.burn-when{display:flex;align-items:center;gap:10px;font:400 13px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mist);margin-bottom:6px}
+.credits{width:100%;border-collapse:collapse}
+.credits thead th{font:400 12px var(--mono);color:var(--mist);text-transform:uppercase;letter-spacing:.08em;text-align:left;padding:0 0 10px}
+.credits thead th:last-child,.credits td:last-child{text-align:right}
+.credits tbody tr{border-top:1px solid var(--line)}
+.credits tbody th{font:500 44px/1.05 var(--cond);color:#fff;text-align:left;padding:12px 18px 12px 0;white-space:nowrap;letter-spacing:-.01em}
+.credits td{font-size:20px;padding:12px 0;color:var(--pale)}
+.credits td:last-child{font:400 14px var(--mono);color:var(--mist)}
+/* the bridge: Brian's missing credit, then the guitarist who wrote the book */
+.bridge{margin:88px 0 0;padding:64px 0 72px;background:linear-gradient(180deg,var(--slate),var(--predawn))}
+.bridge blockquote{margin:0 auto;max-width:var(--wrap);padding:0 var(--gut);border:0}
+.bridge blockquote p{font:400 40px/1.25 var(--serif);font-style:italic;color:#fff;max-width:22em;margin:0 0 14px;text-wrap:balance}
+.bridge footer{font:400 15px var(--cond);color:var(--mist)}
+
+/* ---- The author: one paragraph, a film, forty years, three books ---- */
+.author{background:linear-gradient(180deg,var(--predawn) 0,#22334a 40%,#2c3f55 100%);padding:24px 0 104px}
+.author .eyebrow{color:var(--mist)}
+.author-grid{display:grid;grid-template-columns:360px minmax(0,1fr);gap:64px;align-items:end}
+.author-portrait{display:block;margin:0}
+.author-portrait img{width:100%;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.author-lead{font-size:26px;line-height:1.45;color:#fff;max-width:26em}
+.author-text p{max-width:36em}
+.life-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px 32px;margin:88px 0 26px;padding-top:28px;border-top:1px solid var(--line)}
+.life-head h3{font-size:30px;color:#fff}
+.legend{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font:400 13px/1.4 var(--mono);color:var(--mist)}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend .m-rec,.legend .m-later{color:#fff}
+.life{list-style:none;margin:0;padding:0;position:relative}
+.life>li{display:grid;grid-template-columns:110px minmax(0,1fr) 300px;gap:0 40px;position:relative;padding:0 0 44px}
+.life>li::before{content:"";position:absolute;left:131px;top:12px;bottom:0;border-left:1px solid rgba(227,236,244,.45)}
+.life>li:last-child::before{display:none}
+.life .ly{font:500 30px/1 var(--mono);color:#fff;letter-spacing:-.02em;padding-top:2px}
+.life .lm{position:absolute;left:125px;top:9px;color:#fff}
+.life .lc{padding-left:34px;min-width:0}
+.life .lc h4{font:500 26px/1.15 var(--cond);color:#fff;margin:0 0 6px}
+.life .lc h4 cite{font-style:normal}
+.life .meta{font:400 13px/1.5 var(--mono);color:var(--mist);margin:0 0 10px}
+.life .lc p{font-size:16px;line-height:1.55;max-width:34em}
+.life .lc .text-link{color:#fff}
+.life .lc-book{display:grid;grid-template-columns:150px minmax(0,1fr);gap:26px;align-items:start}
+.life .lc-book img{width:150px;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.life .note{align-self:start;border-left:2px solid rgba(227,236,244,.25);padding:2px 0 0 18px;font-size:17px;line-height:1.5;color:#fff}
+.life .note .nl{display:flex;align-items:center;gap:9px;font:400 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--mist);margin:0 0 8px}
+.life .note p{margin:0}
+.life .gap{padding-bottom:28px}
+.life .gap::before{border-left:2px dashed rgba(227,236,244,.55)}
+.life .gap .ly{font:400 15px/1.4 var(--mono);color:var(--mist);letter-spacing:0;padding-top:52px}
+.life .gap .lc{min-height:150px}
+.life .small .ly{font-size:22px}
+.life .small .lc{font:400 17px/1.45 var(--cond);color:var(--pale)}
+.life .fut .ly{color:var(--lamp)}
+.life .fut .lm{border-color:var(--lamp)}
+.life .fut h4{color:var(--lamp)}
+.life .fut h4 cite{font-style:normal}
+/* the screening sits inside 1969: the film is the story of that paragraph */
+.screening{margin:22px 0 0;max-width:720px}
+.screening h4{font:500 30px/1.1 var(--cond);color:#fff;margin:0 0 6px}
+.screening .film-description{font-size:16px;color:var(--pale);margin:0 0 16px;max-width:36em}
 
 /* The night */
 .night{background:var(--night);padding:6px 0 72px}
@@ -157,98 +287,6 @@ h1{font-size:64px;letter-spacing:-.012em;color:var(--ink);margin:0 0 22px}
   .js .clock.reveal.in .mark.dim{opacity:.28}
 }
 
-/* Then and later */
-.then-later{background:linear-gradient(180deg,var(--night),var(--pool));padding:84px 0}
-.then-later h2,.book h2,.musician h2,.author h2{font-size:44px;color:#fff;margin-bottom:14px}
-.section-intro{color:var(--mist);max-width:38em;margin-bottom:36px}
-.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
-.pair{align-content:start;display:grid;grid-template-columns:1fr 1fr;gap:6px 28px;border-top:1px solid var(--line);padding:22px 0 30px}
-.pair h3{grid-column:1/-1;font-size:22px;color:#fff;margin-bottom:8px}
-.pair .when{font:400 13px/1.4 var(--mono);color:var(--mist);margin:0 0 6px;text-transform:uppercase;letter-spacing:.04em}
-.pair .then p:last-child,.pair .later p:last-child{margin:0;font-size:17px}
-.pair .later{border-left:1px dashed var(--line);padding-left:24px}
-
-/* The book */
-.book{background:linear-gradient(180deg,var(--pool),var(--deep));padding:84px 0}
-.book-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:72px;align-items:start}
-.book-text>p{max-width:36em}
-.movements{list-style:none;margin:34px 0 0;padding:0;counter-reset:mv}
-.movements li{display:grid;grid-template-columns:130px 1fr;gap:4px 24px;border-top:1px solid var(--line);padding:16px 0}
-.mv-n{font:400 13px/1.7 var(--mono);color:var(--mist);grid-row:span 2}
-.mv-t{font:500 21px/1.2 var(--cond);color:#fff}
-.mv-d{font-size:16px;color:var(--pale)}
-.edition{border:1px solid var(--line);padding:26px 28px;position:sticky;top:24px}
-.edition h3{font-size:16px;text-transform:uppercase;letter-spacing:.08em;color:var(--mist);margin-bottom:16px}
-.edition dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:0 0 18px;font-size:16px}
-.edition dt{font:400 13px/1.9 var(--mono);color:var(--mist)}
-.edition dd{margin:0;color:#fff}
-.edition-note{font:400 14px/1.5 var(--cond);color:var(--mist);margin:0}
-
-/* The musician */
-.musician{background:var(--slate);padding:84px 0}
-.musician .eyebrow{color:var(--mist)}
-.mus-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:start;margin-top:18px}
-.mus-lead{font-size:23px;line-height:1.5;color:#fff;max-width:30em}
-.burn{margin:40px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:16px;line-height:1.55;color:var(--mist);max-width:34em}
-.burn-when{display:block;font:400 13px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mist);margin-bottom:6px}
-blockquote{margin:28px 0 0;padding:0 0 0 22px;border-left:2px solid var(--lamp)}
-blockquote p{font-size:22px;line-height:1.45;font-style:italic;color:#fff;margin:0 0 8px}
-blockquote footer{font:400 14px var(--cond);color:var(--mist)}
-.credits{width:100%;border-collapse:collapse}
-.credits thead th{font:400 12px var(--mono);color:var(--mist);text-transform:uppercase;letter-spacing:.08em;text-align:left;padding:0 0 10px}
-.credits thead th:last-child,.credits td:last-child{text-align:right}
-.credits tbody tr{border-top:1px solid var(--line)}
-.credits tbody th{font:500 32px/1.1 var(--cond);color:#fff;text-align:left;padding:14px 18px 14px 0;white-space:nowrap}
-.credits td{font-size:20px;padding:14px 0;color:var(--pale)}
-.credits td:last-child{font:400 14px var(--mono);color:var(--mist)}
-
-/* The author: the page begins to lighten */
-.author{background:linear-gradient(180deg,var(--slate) 0,var(--predawn) 55%,#33465a 100%);padding:84px 0 92px}
-.author .eyebrow{color:var(--mist)}
-.author-grid{display:grid;grid-template-columns:260px minmax(0,1.4fr) minmax(0,1fr);gap:56px;align-items:start}
-.author-portrait{display:block;margin-top:6px}
-.author-portrait img{width:100%;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.author-lead{font-size:23px;line-height:1.5;color:#fff}
-.author-text p{max-width:34em}
-.author-clock{list-style:none;margin:6px 0 0;padding:0;border-left:1px solid rgba(227,236,244,.4)}
-.author-clock li{display:grid;grid-template-columns:62px 1fr;gap:12px;padding:0 0 14px 20px;position:relative;font:400 16px/1.4 var(--cond);color:var(--pale)}
-.author-clock li::before{content:"";position:absolute;left:-5px;top:6px;width:9px;height:9px;background:var(--pale)}
-.author-clock li:last-child::before{background:var(--lamp)}
-.author-clock .yr{font:500 14px/1.6 var(--mono);color:#fff}
-.dallas-title{font-size:26px;color:#fff;margin:64px 0 24px;padding-top:28px;border-top:1px solid var(--line)}
-.dallas{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-.other-book{display:grid;grid-template-columns:150px 1fr;gap:26px;align-items:start}
-.other-book img{width:150px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.other-book h4{font-size:24px;color:#fff;margin-bottom:6px}
-.other-book h4 cite{font-style:normal}
-.other-book .meta{font:400 13px var(--mono);color:var(--mist);margin-bottom:10px}
-.other-book p{font-size:16px}
-.other-book .text-link{color:#fff}
-
-/* Author film */
-/* In his own words: the paper he kept and the manuscript he cut. A warm page in the pre-dawn, ahead of the dawn at "Find the book". */
-.kept{margin:72px 0 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#efe7d8;color:var(--ink);box-shadow:0 30px 70px rgba(0,0,0,.35)}
-.kept-item{padding:44px 48px 48px}
-.kept-item+.kept-item{border-left:1px solid rgba(7,18,29,.18)}
-.kept-label{font:500 13px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#5a4a33;margin:0 0 18px}
-.kept-big{font:400 30px/1.32 var(--serif);margin:0 0 16px;color:var(--ink);text-wrap:pretty}
-.kept-small{font-size:17px;line-height:1.55;color:#2d3a46;margin:0;max-width:34em}
-.kept :focus-visible{outline-color:var(--ink)}
-.author .dallas-title{margin-top:80px}
-/* The next book, just over the horizon: type only, no cover */
-.next-book{margin-top:52px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 40px;align-items:end;padding:30px 0 26px;border-top:1px solid var(--line);position:relative}
-.next-book::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,rgba(240,213,138,0) 30%,rgba(240,213,138,.9))}
-.nb-status{font:500 13px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--lamp);margin:0 0 8px}
-.next-book h4{font:500 40px/1.05 var(--cond);color:#fff;margin:0}
-.next-book h4 cite{font-style:normal}
-.nb-when{font:400 16px/1.5 var(--cond);color:var(--pale);margin:0;text-align:right;max-width:22em}
-
-/* Author film: a screening in the last of the night */
-.film{background:linear-gradient(180deg,#33465a 0,#0d151b 320px,#070b0d 100%);padding:96px 0 110px}
-.film-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26em);gap:36px;align-items:end;margin-bottom:30px}
-.film .eyebrow{color:var(--lamp);margin-bottom:10px}
-.film h2{font-size:clamp(44px,5vw,72px);letter-spacing:-.015em;color:#fff}
-.film-description{line-height:1.55;margin:0;text-wrap:pretty}
 .film-screen{display:grid;min-width:0}
 .film-screen img,.film-screen video{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;outline:1px solid var(--line);background:var(--night)}
 .film-play{position:relative;display:block;width:100%;padding:0;background:none;border:0;text-align:left;color:#fff;cursor:pointer;font:500 20px/1.3 var(--cond)}
@@ -277,64 +315,93 @@ blockquote footer{font:400 14px var(--cond);color:var(--mist)}
 .foot-row{display:flex;justify-content:space-between;gap:24px;padding-top:22px;padding-bottom:22px;font:400 14px/1.5 var(--cond)}
 .foot-row p{margin:0}
 
-/* Tablet */
+/* The ending's recollection mark */
+.find .eyebrow{display:flex;align-items:center;gap:10px}
+.find .eyebrow .m-later{color:var(--ink-2)}
+.find h2{max-width:22em;text-wrap:balance}
+
+/* ---- Tablet ---- */
 @media (max-width:1100px){
   :root{--gut:36px}
-  .opening-grid{grid-template-columns:240px minmax(0,1fr);gap:44px}
-  .opening-cover img{width:240px}
-  h1{font-size:56px}
+  .open-stage{grid-template-columns:minmax(0,1fr) 270px;gap:0 40px}
+  .open-cover img{width:270px}
+  .open-foot{grid-template-columns:1fr}
   .pairs{grid-template-columns:1fr}
-  .kept-item{padding:36px 34px 40px}
-  .kept-big{font-size:26px}
-  .book-grid,.mus-grid,.author-grid{gap:48px}
-  .author-grid{grid-template-columns:220px minmax(0,1fr);row-gap:32px}
-  .author-portrait{grid-column:1;grid-row:1 / 3}
+  .book-grid,.mus-grid{gap:48px}
+  .author-grid{grid-template-columns:260px minmax(0,1fr);gap:44px}
+  .life>li{grid-template-columns:90px minmax(0,1fr) 230px;gap:0 28px}
+  .life>li::before{left:105px}.life .lm{left:99px}
+  .life .lc-book{grid-template-columns:110px minmax(0,1fr);gap:20px}.life .lc-book img{width:110px}
+  .credits tbody th{font-size:36px}
 }
 @media (max-width:899px){
   .night-head{grid-template-columns:1fr;gap:12px}
-  .book-grid,.mus-grid,.author-grid,.dallas{grid-template-columns:1fr}
-  .author-portrait{grid-column:auto;grid-row:auto;width:220px;margin-top:0}
+  .book-grid,.mus-grid,.author-grid{grid-template-columns:1fr}
   .edition{position:static}
+  .author-portrait{width:260px}
+  .life>li{grid-template-columns:80px minmax(0,1fr);row-gap:18px}
+  .life>li::before{left:95px}.life .lm{left:89px}
+  .life .note{grid-column:2;margin-left:34px}
 }
-/* Phone */
+/* ---- Phone ---- */
 @media (max-width:759px){
   :root{--gut:20px}
   body{font-size:17px}
   .head-row{flex-direction:column;align-items:flex-start;gap:0;min-height:0;padding-top:10px}
   .site-head ul{flex-wrap:wrap;gap:0 4px;margin-left:-8px}
   .site-head nav a{font-size:15px;padding:14px 8px}
-  .opening{padding:8px 0 72px;background:linear-gradient(180deg,var(--sky) 0,var(--sky-2) calc(100% - 66px),#4f6f91 calc(100% - 40px),#141b21 calc(100% - 14px),var(--night) 100%)}
-  .opening-cover{margin:0}
-  .opening-grid{grid-template-columns:132px minmax(0,1fr);gap:14px 18px;padding-left:var(--gut)}
-  .opening-cover img{width:132px}
-  .opening-text{display:contents}
-  .opening .eyebrow{grid-column:2;grid-row:1;align-self:start;font-size:12px;margin:2px 0 0}
-  h1{grid-column:2;grid-row:1;align-self:end;font-size:34px;margin:0 0 4px}
-  .lead{grid-column:1/-1;font-size:17px;margin:8px 0 6px}
-  .actions{grid-column:1/-1}
+  .open-stage{padding:18px var(--gut) 44px;min-height:0;grid-template-columns:minmax(0,1fr) 116px;grid-template-rows:auto auto auto auto;gap:0 16px}
+  .open-eyebrow{grid-column:1/-1;font-size:12px}
+  .open-cover{grid-column:2;grid-row:2;align-self:start;margin-top:14px}
+  .open-cover img{width:116px}
+  .opening h1{grid-column:1;grid-row:2;align-self:end;margin:14px 0 0}
+  .h1-name{font-size:34px}
+  .h1-book{font-size:17px}
+  .times{grid-column:1/-1;grid-row:3;margin:18px 0 20px}
+  .t{display:block}
+  .t b{display:block}
+  .t small{max-width:none;padding:6px 0 0}
+  .t small i{display:none}
+  .t-inf{margin:14px 0 0}
+  .t b{font-size:clamp(74px,24vw,104px)}
+  .t-inf{margin-left:.32em}
+  .t small{font-size:12px;padding-bottom:.6em}
+  .t small i{font-size:11px}
+  .open-foot{display:contents}
+  .opening h1{grid-row:2}
+  .open-lead{grid-column:1/-1;grid-row:5;font-size:16px;margin:20px 0 0}
+  .open-foot .actions{grid-column:1/-1;grid-row:4}
   .night h2,.then-later h2,.book h2,.musician h2,.author h2{font-size:32px}
+  .then-later,.book{padding:72px 0}
   .pair{grid-template-columns:1fr}
-  .pair .later{border-left:0;border-top:1px dashed var(--line);padding:12px 0 0}
-  .movements li{grid-template-columns:1fr}
-  .mv-n{grid-row:auto}
-  .credits tbody th{font-size:24px}
-  .credits td{font-size:17px}
-  .author-lead{font-size:20px}
-  .other-book{grid-template-columns:96px 1fr;gap:18px}
-  .other-book img{width:96px}
+  .pair .then{padding:0 0 14px}
+  .pair .later{border-left:0;border-top:1px dashed var(--line);padding:14px 0 0}
+  .pair .yr{font-size:28px}
+  .movements{flex-direction:column;gap:22px}
+  .ticks{height:22px;margin-bottom:10px}
+  .ruler-ends{flex-direction:column;gap:2px}
+  .ruler-ends span:last-child{text-align:left}
+  .musician{padding-top:72px}
   .mus-lead{font-size:20px}
-  .kept{grid-template-columns:1fr;margin-top:48px}
-  .kept-item{padding:28px 22px 30px}
-  .kept-item+.kept-item{border-left:0;border-top:1px solid rgba(7,18,29,.18)}
-  .kept-big{font-size:23px}
-  .kept-small{font-size:16px}
-  .author .dallas-title{margin-top:56px}
-  .next-book{grid-template-columns:1fr;gap:8px;margin-top:44px}
-  .next-book h4{font-size:30px}
-  .nb-when{text-align:left;max-width:none}
-  .film{padding:64px 0 72px}
-  .film-intro{grid-template-columns:1fr;gap:12px;margin-bottom:20px}
-  .film h2{font-size:clamp(35px,10vw,48px)}
+  .credits tbody th{font-size:26px}
+  .credits td{font-size:17px}
+  .bridge{margin-top:56px;padding:48px 0 52px}
+  .bridge blockquote p{font-size:27px}
+  .author-portrait{width:220px}
+  .author-lead{font-size:21px}
+  .life-head{margin-top:56px}
+  .life-head h3{font-size:25px}
+  .life>li{grid-template-columns:56px minmax(0,1fr);gap:14px 0;padding-bottom:36px}
+  .life>li::before{left:62px}.life .lm{left:56px}
+  .life .ly{font-size:19px}
+  .life .small .ly{font-size:17px}
+  .life .lc{padding-left:24px}
+  .life .note{margin-left:24px}
+  .life .gap .ly{padding-top:20px;font-size:12px}
+  .life .gap .lc{min-height:70px}
+  .life .lc-book{grid-template-columns:1fr;gap:14px}.life .lc-book img{width:96px}
+  .life .lc h4{font-size:22px}
+  .screening h4{font-size:24px}
   .film-play{font-size:17px}
   .film-play-label{left:14px;bottom:12px;gap:12px}
   .film-play-label::before{width:44px;height:44px;background-size:20px}
@@ -346,10 +413,11 @@ blockquote footer{font:400 14px var(--cond);color:var(--mist)}
   .foot-row{flex-direction:column;gap:6px}
 }
 @media (max-width:359px){
-  .opening-grid{grid-template-columns:104px minmax(0,1fr)}
-  .opening-cover img{width:104px}
-  h1{font-size:29px}
-  .lead{font-size:16px}
-  .opening .eyebrow{font-size:11px}
-  .credits tbody th{font-size:20px;padding-right:10px}
+  .open-stage{grid-template-columns:minmax(0,1fr) 96px}
+  .open-cover img{width:96px}
+  .h1-name{font-size:29px}
+  .t b{font-size:70px}
+  .credits tbody th{font-size:21px;padding-right:10px}
+  .life .lc-book{grid-template-columns:1fr}
 }
+

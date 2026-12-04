@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/ibm-plex-sans-condensed-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=rev-20261205">
+<link rel="stylesheet" href="assets/css/site.css?v=v3-20261205">
 <script>document.documentElement.classList.replace('no-js','js');</script>
 </head>
 <body>
@@ -32,10 +32,9 @@
     <nav aria-label="Main">
       <ul>
         <li><a href="#night">The night</a></li>
-        <li><a href="#then-later">Then and later</a></li>
         <li><a href="#book">The book</a></li>
-        <li><a href="#author">The author</a></li>
-        <li><a href="#film">Author film</a></li>
+        <li><a href="#musician">Brian Jones</a></li>
+        <li><a href="#author">The author &amp; film</a></li>
         <li><a href="#find">Find the book</a></li>
       </ul>
     </nav>
@@ -44,21 +43,22 @@
 
 <main id="main">
   <section class="opening" id="top" aria-labelledby="opening-title">
-    <div class="wrap opening-grid">
-      <figure class="opening-cover">
+    <div class="open-stage">
+      <p class="open-eyebrow">July 2, 1969 · Cotchford Farm, Sussex</p>
+      <ol class="times" aria-label="Two times given for the death of Brian Jones">
+        <li class="t t-rec"><b>11:30</b><small><span class="m m-rec" aria-hidden="true"></span>PM · on the inquest record<i>Coroner’s inquisition, July 7, 1969</i></small></li>
+        <li class="t t-inf"><b>10:00</b><small><span class="m m-inf" aria-hidden="true"></span>PM, or close to it · Gilbride’s inference<i>From the witnesses’ times, sunset and the last of the twilight</i></small></li>
+      </ol>
+      <figure class="open-cover">
         <picture>
-          <source type="image/webp" srcset="assets/covers/the-secret-murder-of-brian-jones-480.webp 480w, assets/covers/the-secret-murder-of-brian-jones-960.webp 960w" sizes="(max-width: 759px) 132px, 300px">
-          <img src="assets/covers/the-secret-murder-of-brian-jones-480.jpg" srcset="assets/covers/the-secret-murder-of-brian-jones-480.jpg 480w, assets/covers/the-secret-murder-of-brian-jones-960.jpg 960w" sizes="(max-width: 759px) 132px, 300px" width="480" height="719" alt="Cover of The Secret Murder of Brian Jones by Richard Gilbride: the early Rolling Stones in shadow, Brian Jones in front in a tan coat, under a pale blue sky.">
+          <source type="image/webp" srcset="assets/covers/the-secret-murder-of-brian-jones-480.webp 480w, assets/covers/the-secret-murder-of-brian-jones-960.webp 960w" sizes="(max-width: 359px) 96px, (max-width: 759px) 116px, (max-width: 1100px) 270px, 340px">
+          <img src="assets/covers/the-secret-murder-of-brian-jones-960.jpg" srcset="assets/covers/the-secret-murder-of-brian-jones-480.jpg 480w, assets/covers/the-secret-murder-of-brian-jones-960.jpg 960w" sizes="(max-width: 359px) 96px, (max-width: 759px) 116px, (max-width: 1100px) 270px, 340px" width="480" height="719" fetchpriority="high" alt="Cover of The Secret Murder of Brian Jones by Richard Gilbride: the early Rolling Stones in shadow, Brian Jones in front in a tan coat, under a pale blue sky.">
         </picture>
       </figure>
-      <div class="opening-text">
-        <p class="eyebrow">Richard Gilbride <span aria-hidden="true">·</span> <cite>The Secret Murder of Brian Jones</cite> <span aria-hidden="true">·</span> 2025</p>
-        <h1 id="opening-title">Officially, around midnight.</h1>
-        <p class="lead">On July 2, 1969, Brian Jones, founder of the Rolling Stones, was found at the bottom of the swimming pool at his Sussex farmhouse. The inquest called it misadventure. Richard Gilbride’s investigation argues otherwise, and begins where the records stop agreeing: on the clock.</p>
-        <p class="actions">
-          <a class="btn btn-ink" href="#find">Find the book</a>
-          <a class="text-link" href="#night">Walk through the night</a>
-        </p>
+      <h1 id="opening-title"><span class="h1-name">Richard Gilbride</span> <span class="h1-book"><cite>The Secret Murder of Brian Jones</cite></span></h1>
+      <div class="open-foot">
+        <p class="open-lead">On July 2, 1969, Brian Jones, founder of the Rolling Stones, was found at the bottom of the swimming pool at his Sussex farmhouse. The inquest called it misadventure. Gilbride’s investigation argues otherwise, and begins where the records stop agreeing: on the clock.</p>
+        <p class="actions"><a class="btn btn-pale" href="#find">Find the book</a> <a class="text-link" href="#night">Walk through the night</a></p>
       </div>
     </div>
   </section>
@@ -134,23 +134,23 @@
       <div class="pairs">
         <article class="pair">
           <h3>The nurse staying at the house</h3>
-          <div class="then"><p class="when">July 3, 1969 · police statement</p><p>One of the men came in asking for a towel; she went out and saw him at the bottom of the pool.</p></div>
-          <div class="later"><p class="when">2008 · newspaper interview</p><p>She called the statement “a pack of lies” and said a detective had suggested most of it.</p></div>
+          <div class="then"><p class="yr"><span class="m m-rec" aria-hidden="true"></span>1969</p><p class="when">July 3 · police statement</p><p>One of the men came in asking for a towel; she went out and saw him at the bottom of the pool.</p></div>
+          <div class="later"><p class="yr"><span class="m m-later" aria-hidden="true"></span>2008</p><p class="when">Newspaper interview</p><p>She called the statement “a pack of lies” and said a detective had suggested most of it.</p></div>
         </article>
         <article class="pair">
           <h3>The carpet-fitter</h3>
-          <div class="then"><p class="when">1994 · to police</p><p>Last saw Jones at 9 PM, sober and well.</p></div>
-          <div class="later"><p class="when">2000 · newspaper interview</p><p>Jones called goodnight to him from a window at 10 PM.</p></div>
+          <div class="then"><p class="yr"><span class="m m-later" aria-hidden="true"></span>1994</p><p class="when">To police</p><p>Last saw Jones at 9 PM, sober and well.</p></div>
+          <div class="later"><p class="yr"><span class="m m-later" aria-hidden="true"></span>2000</p><p class="when">Newspaper interview</p><p>Jones called goodnight to him from a window at 10 PM.</p></div>
         </article>
         <article class="pair">
           <h3>The cottage up the lane</h3>
-          <div class="then"><p class="when">To a biographer</p><p>Screaming at about ten, then cars reversing out of the drive at speed.</p></div>
-          <div class="later"><p class="when">To a fan-club researcher</p><p>Nothing at ten; woken after midnight by police lights.</p></div>
+          <div class="then"><p class="yr wd"><span class="m m-later" aria-hidden="true"></span>To a biographer</p><p>Screaming at about ten, then cars reversing out of the drive at speed.</p></div>
+          <div class="later"><p class="yr wd"><span class="m m-later" aria-hidden="true"></span>To a researcher</p><p class="when">A fan-club researcher</p><p>Nothing at ten; woken after midnight by police lights.</p></div>
         </article>
         <article class="pair pair-verdict">
           <h3>The verdict</h3>
-          <div class="then"><p class="when">July 7, 1969 · inquest</p><p>Drowning while under the influence of alcohol and drugs: misadventure.</p></div>
-          <div class="later"><p class="when">1994 and 2009</p><p>A Home Office pathologist reviewing the papers is reported as unable to exclude that Jones was held under water. In 2009 Sussex Police reviewed the case and found no new evidence to reopen it.</p></div>
+          <div class="then"><p class="yr"><span class="m m-rec" aria-hidden="true"></span>1969</p><p class="when">July 7 · inquest</p><p>Drowning while under the influence of alcohol and drugs: misadventure.</p></div>
+          <div class="later"><p class="yr"><span class="m m-rec" aria-hidden="true"></span>1994 · 2009</p><p class="when">Reviews</p><p>A Home Office pathologist reviewing the papers is reported as unable to exclude that Jones was held under water. In 2009 Sussex Police reviewed the case and found no new evidence to reopen it.</p></div>
         </article>
       </div>
     </div>
@@ -162,12 +162,7 @@
         <h2 id="book-title">A case study in fourteen chapters</h2>
         <p>Gilbride calls the book “a criminological investigation,” not a rock history. It opens with a dream he had in the spring of 2020, in which Brian Jones pulls up beside him on an empty western highway, and it ends with a second dream, at his grave in Cheltenham.</p>
         <p>The official verdict has never been changed. This book is Gilbride’s argument against it, built from the inquest papers, police notes, memoirs, biographies and interviews published over five decades.</p>
-        <ol class="movements">
-          <li><span class="mv-n">Chapters 1–7</span><span class="mv-t">The scene</span><span class="mv-d">From the bonfire two days after the death to the coroner’s verdict: the people at the house, the building crew, a disputed eyewitness, the autopsy and toxicology.</span></li>
-          <li><span class="mv-n">Chapters 8–10</span><span class="mv-t">The band</span><span class="mv-d">The relationships and rivalries of 1965–69, and how the founder lost the band he had named.</span></li>
-          <li><span class="mv-n">Chapters 11–12</span><span class="mv-t">The business</span><span class="mv-d">Management, contracts and the ownership of the music.</span></li>
-          <li><span class="mv-n">Chapters 13–14</span><span class="mv-t">The night again</span><span class="mv-d">His dismissal from the band on June 8, 1969, and a reconstruction of July 2, hour by hour.</span></li>
-        </ol>
+
       </div>
       <aside class="edition" aria-labelledby="edition-title">
         <h3 id="edition-title">This edition</h3>
@@ -181,6 +176,15 @@
         </dl>
         <p class="edition-note">An earlier version appeared from Dorrance in December 2024. The links on this page are for the 2025 MainSpring edition.</p>
       </aside>
+      <div class="ruler">
+        <p class="ruler-ends" aria-hidden="true"><span>Opens · a dream, spring 2020</span><span>Closes · a second dream, at the grave</span></p>
+        <ol class="movements">
+          <li style="--n:7"><span class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="mv-n">Chapters 1–7</span><span class="mv-t">The scene</span><span class="mv-d">From the bonfire two days after the death to the coroner’s verdict: the people at the house, the building crew, a disputed eyewitness, the autopsy and toxicology.</span></li>
+          <li style="--n:3"><span class="ticks" aria-hidden="true"><i></i><i></i><i></i></span><span class="mv-n">Chapters 8–10</span><span class="mv-t">The band</span><span class="mv-d">The relationships and rivalries of 1965–69, and how the founder lost the band he had named.</span></li>
+          <li style="--n:2"><span class="ticks" aria-hidden="true"><i></i><i></i></span><span class="mv-n">Chapters 11–12</span><span class="mv-t">The business</span><span class="mv-d">Management, contracts and the ownership of the music.</span></li>
+          <li style="--n:2"><span class="ticks" aria-hidden="true"><i></i><i></i></span><span class="mv-n">Chapters 13–14</span><span class="mv-t">The night again</span><span class="mv-d">His dismissal from the band on June 8, 1969, and a reconstruction of July 2, hour by hour.</span></li>
+        </ol>
+      </div>
     </div>
   </section>
 
@@ -191,11 +195,7 @@
       <div class="mus-grid">
         <div class="mus-text">
           <p class="mus-lead">Brian Jones founded the band in 1962 and named it after a Muddy Waters song. Before that he played the Cheltenham clubs as Elmo Lewis. On the records, his instruments carried the songs.</p>
-          <blockquote>
-            <p>“He never seemed to get the credit he deserved, or any credit at all.”</p>
-            <footer>From Gilbride’s preface</footer>
-          </blockquote>
-          <p class="burn"><span class="burn-when">July 4, 1969 · Cotchford Farm</span> Two days after the death, a bonfire was lit beside the farmhouse. The housekeeper and the gardener remembered clothes, books and papers going into it; the book argues that tapes and diaries went too.</p>
+          <p class="burn"><span class="burn-when"><span class="m m-later" aria-hidden="true"></span>July 4, 1969 · Cotchford Farm</span> Two days after the death, a bonfire was lit beside the farmhouse. The housekeeper and the gardener remembered clothes, books and papers going into it; the book argues that tapes and diaries went too.</p>
         </div>
         <table class="credits">
           <caption class="sr-only">Instruments Brian Jones played on Rolling Stones recordings</caption>
@@ -210,100 +210,118 @@
         </table>
       </div>
     </div>
+    <div class="bridge">
+      <blockquote>
+        <p>“He never seemed to get the credit he deserved, or any credit at all.”</p>
+        <footer>From Gilbride’s preface</footer>
+      </blockquote>
+    </div>
   </section>
 
   <section class="author" id="author" aria-labelledby="author-title">
     <div class="wrap">
-      <p class="eyebrow">Boston, summer 1969</p>
-      <h2 id="author-title">Richard Gilbride</h2>
       <div class="author-grid">
         <picture class="author-portrait">
-          <source type="image/webp" srcset="assets/author/richard-gilbride-480.webp 480w, assets/author/richard-gilbride-960.webp 960w" sizes="(max-width: 1100px) 220px, 260px">
-          <img src="assets/author/richard-gilbride-480.jpg" srcset="assets/author/richard-gilbride-480.jpg 480w, assets/author/richard-gilbride-960.jpg 960w" sizes="(max-width: 1100px) 220px, 260px" width="480" height="682" loading="lazy" decoding="async" alt="Richard Gilbride, grey-haired and in a blue shirt, playing an acoustic guitar outdoors.">
+          <source type="image/webp" srcset="assets/author/richard-gilbride-480.webp 480w, assets/author/richard-gilbride-960.webp 960w" sizes="(max-width: 759px) 220px, (max-width: 1100px) 260px, 360px">
+          <img src="assets/author/richard-gilbride-480.jpg" srcset="assets/author/richard-gilbride-480.jpg 480w, assets/author/richard-gilbride-960.jpg 960w" sizes="(max-width: 759px) 220px, (max-width: 1100px) 260px, 360px" width="480" height="682" loading="lazy" decoding="async" alt="Richard Gilbride, grey-haired and in a blue shirt, playing an acoustic guitar outdoors.">
         </picture>
         <div class="author-text">
+          <p class="eyebrow">The author</p>
+          <h2 id="author-title">Richard Gilbride</h2>
           <p class="author-lead">He was fourteen, reading the <cite>Boston Globe</cite> at home, when he found a one-paragraph item at the back of the first section: the Rolling Stones’ guitarist had drowned. He could not see how the band could go on without its founder.</p>
           <p>Gilbride grew up in Boston in the 1960s, studied philosophy and chemistry, worked in the building trades and has played guitar for decades. His earlier books went to Dallas, to the assassination of President Kennedy, and to the people who worked in the Texas School Book Depository.</p>
         </div>
-        <ol class="author-clock" aria-label="Richard Gilbride’s investigations">
-          <li><span class="yr">1969</span><span>Reads of the drowning, aged fourteen</span></li>
-          <li><span class="yr">2009</span><span><cite>Matrix for Assassination</cite></span></li>
-          <li><span class="yr">2015</span><span>Begins publishing his JFK research online</span></li>
-          <li><span class="yr">2021</span><span><cite>JFK Inside Job</cite></span></li>
-          <li><span class="yr">2025</span><span><cite>The Secret Murder of Brian Jones</cite></span></li>
-        </ol>
       </div>
 
-      <div class="kept">
-        <div class="kept-item">
-          <h3 class="kept-label">The paper</h3>
-          <p class="kept-big">He kept that newspaper for eleven years, then gave it to a dear friend.</p>
-          <p class="kept-small">As he tells it, he hoped the memento would stay intact.</p>
-        </div>
-        <div class="kept-item">
-          <h3 class="kept-label">The manuscript</h3>
-          <p class="kept-big">What he calls the snowmobile cabin manuscript got his first book off the ground.</p>
-          <p class="kept-small">By his account, it grew to about 1,300 pages before he cut it to 350 for the final draft.</p>
-        </div>
+      <div class="life-head">
+        <h3>From one paragraph to three books</h3>
+        <ul class="legend" aria-label="Key">
+          <li><span class="m m-rec" aria-hidden="true"></span>Dated</li>
+          <li><span class="m m-later" aria-hidden="true"></span>In his own account, undated</li>
+          <li><span class="m m-inf" aria-hidden="true"></span>His estimate</li>
+        </ul>
       </div>
-
-      <h3 class="dallas-title">Dallas, 1963: the earlier investigations</h3>
-      <div class="dallas">
-        <article class="other-book">
-          <img src="assets/covers/jfk-inside-job-480.jpg" width="480" height="649" loading="lazy" alt="Cover of JFK Inside Job: an aerial photograph of Dealey Plaza, Dallas.">
-          <div>
-            <h4><cite>JFK Inside Job</cite></h4>
-            <p class="meta">GoldTouch Press · 2021 · 438 pages</p>
-            <p>Essays gathered from his research website. Since 2009 Gilbride has concentrated on the Texas School Book Depository and its employees; he argues that several of Lee Harvey Oswald’s co-workers took part in the plot and then framed him.</p>
-            <a class="text-link" href="https://www.barnesandnoble.com/w/jfk-inside-job-richard-gilbride/1140541122" target="_blank" rel="noopener noreferrer">See <cite>JFK Inside Job</cite> at Barnes &amp; Noble</a>
+      <ol class="life">
+        <li>
+          <span class="ly">1969</span><span class="lm m m-rec" aria-hidden="true"></span>
+          <div class="lc">
+            <h4>Reads of the drowning, aged fourteen</h4>
+            <div class="screening" id="film">
+              <h4 id="film-title">The Paper He Kept</h4>
+              <p class="film-description">A short film about a one-paragraph news item, the boy who read it, and the decades of curiosity behind Richard Gilbride’s three books.</p>
+              <div class="film-screen">
+                <button class="film-play" type="button" aria-label="Watch the film: The Paper He Kept, 38 seconds, with sound" disabled>
+                  <img src="assets/film/the-paper-he-kept-matrix.webp" width="1280" height="720" loading="lazy" decoding="async" alt="">
+                  <span class="film-play-label" aria-hidden="true">Watch the film</span>
+                </button>
+                <template id="film-player">
+                  <video controls playsinline preload="none" poster="assets/film/the-paper-he-kept-matrix.webp" width="1280" height="720" aria-label="The Paper He Kept — Richard Gilbride author film">
+                    <source src="assets/film/the-paper-he-kept.mp4" type="video/mp4">
+                    <a href="assets/film/the-paper-he-kept.mp4">Watch the film</a>
+                  </video>
+                </template>
+                <noscript><a class="text-link film-nojs" href="assets/film/the-paper-he-kept.mp4">Watch the film</a></noscript>
+                <p class="film-meta">Author film · 0:38 · with sound</p>
+                <p class="film-status" id="film-status" role="status"></p>
+              </div>
+            </div>
           </div>
-        </article>
-        <article class="other-book">
-          <img src="assets/covers/matrix-for-assassination-480.jpg" width="480" height="640" loading="lazy" alt="Cover of Matrix for Assassination: The JFK Conspiracy: a portrait of John F. Kennedy clipped to a manila case folder.">
-          <div>
-            <h4><cite>Matrix for Assassination: The JFK Conspiracy</cite></h4>
-            <p class="meta">Trafford Publishing · 2009 · 484 pages</p>
-            <p>His first book, drawing on assassination records released under the JFK Records Collection Act of 1992, with some 300 photographs: Gilbride’s case for a conspiracy at Dealey Plaza.</p>
-            <a class="text-link" href="https://www.trafford.com/BookStore/BookDetails/165067-Matrix-for-Assassination" target="_blank" rel="noopener noreferrer">See <cite>Matrix for Assassination</cite> at Trafford</a>
+          <div class="note"><p class="nl"><span class="m m-later" aria-hidden="true"></span>His account · undated</p><p>He kept that newspaper for eleven years, then gave it to a dear friend. As he tells it, he hoped the memento would stay intact.</p></div>
+        </li>
+        <li class="gap">
+          <span class="ly">Forty years</span>
+          <div class="lc"></div>
+          <div class="note"><p class="nl"><span class="m m-later" aria-hidden="true"></span>His account · undated</p><p>What he calls the snowmobile cabin manuscript got his first book off the ground. By his account, it grew to about 1,300 pages before he cut it to 350 for the final draft.</p></div>
+        </li>
+        <li>
+          <span class="ly">2009</span><span class="lm m m-rec" aria-hidden="true"></span>
+          <div class="lc lc-book">
+            <img src="assets/covers/matrix-for-assassination-480.jpg" width="480" height="640" loading="lazy" alt="Cover of Matrix for Assassination: The JFK Conspiracy: a portrait of John F. Kennedy clipped to a manila case folder.">
+            <div>
+              <h4><cite>Matrix for Assassination: The JFK Conspiracy</cite></h4>
+              <p class="meta">Trafford Publishing · 2009 · 484 pages</p>
+              <p>His first book, drawing on assassination records released under the JFK Records Collection Act of 1992, with some 300 photographs: Gilbride’s case for a conspiracy at Dealey Plaza.</p>
+              <a class="text-link" href="https://www.trafford.com/BookStore/BookDetails/165067-Matrix-for-Assassination" target="_blank" rel="noopener noreferrer">See <cite>Matrix for Assassination</cite> at Trafford</a>
+            </div>
           </div>
-        </article>
-      </div>
-      <aside class="next-book" aria-labelledby="next-title">
-        <div>
-          <p class="nb-status">Forthcoming</p>
-          <h4 id="next-title"><cite>JFK Inside Job: A Retrospective</cite></h4>
-        </div>
-        <p class="nb-when">Expected February–March 2027, by the author’s estimate</p>
-      </aside>
-    </div>
-  </section>
-
-  <section class="film" id="film" aria-labelledby="film-title">
-    <div class="wrap">
-      <div class="film-screening">
-        <header class="film-intro">
-          <div>
-            <p class="eyebrow">The man behind the books</p>
-            <h2 id="film-title">The Paper He Kept</h2>
+        </li>
+        <li class="small">
+          <span class="ly">2015</span><span class="lm m m-rec" aria-hidden="true"></span>
+          <div class="lc">Begins publishing his JFK research online</div>
+        </li>
+        <li>
+          <span class="ly">2021</span><span class="lm m m-rec" aria-hidden="true"></span>
+          <div class="lc lc-book">
+            <img src="assets/covers/jfk-inside-job-480.jpg" width="480" height="649" loading="lazy" alt="Cover of JFK Inside Job: an aerial photograph of Dealey Plaza, Dallas.">
+            <div>
+              <h4><cite>JFK Inside Job</cite></h4>
+              <p class="meta">GoldTouch Press · 2021 · 438 pages</p>
+              <p>Essays gathered from his research website. Since 2009 Gilbride has concentrated on the Texas School Book Depository and its employees; he argues that several of Lee Harvey Oswald’s co-workers took part in the plot and then framed him.</p>
+              <a class="text-link" href="https://www.barnesandnoble.com/w/jfk-inside-job-richard-gilbride/1140541122" target="_blank" rel="noopener noreferrer">See <cite>JFK Inside Job</cite> at Barnes &amp; Noble</a>
+            </div>
           </div>
-          <p class="film-description">A short film about a one-paragraph news item, the boy who read it, and the decades of curiosity behind Richard Gilbride’s three books.</p>
-        </header>
-        <div class="film-screen">
-          <button class="film-play" type="button" aria-label="Watch the film: The Paper He Kept, 38 seconds, with sound" disabled>
-            <img src="assets/film/the-paper-he-kept-matrix.webp" width="1280" height="720" loading="lazy" decoding="async" alt="">
-            <span class="film-play-label" aria-hidden="true">Watch the film</span>
-          </button>
-          <template id="film-player">
-            <video controls playsinline preload="none" poster="assets/film/the-paper-he-kept-matrix.webp" width="1280" height="720" aria-label="The Paper He Kept — Richard Gilbride author film">
-              <source src="assets/film/the-paper-he-kept.mp4" type="video/mp4">
-              <a href="assets/film/the-paper-he-kept.mp4">Watch the film</a>
-            </video>
-          </template>
-          <noscript><a class="text-link film-nojs" href="assets/film/the-paper-he-kept.mp4">Watch the film</a></noscript>
-          <p class="film-meta">Author film · 0:38 · with sound</p>
-          <p class="film-status" id="film-status" role="status"></p>
-        </div>
-      </div>
+        </li>
+        <li>
+          <span class="ly">2025</span><span class="lm m m-rec" aria-hidden="true"></span>
+          <div class="lc lc-book">
+            <img src="assets/covers/the-secret-murder-of-brian-jones-480.jpg" width="480" height="719" loading="lazy" alt="Cover of The Secret Murder of Brian Jones.">
+            <div>
+              <h4><cite>The Secret Murder of Brian Jones</cite></h4>
+              <p class="meta">MainSpring Books · 2025 · 176 pages</p>
+              <p>Fifty-six years after the paragraph, his investigation of that night.</p>
+              <a class="text-link" href="#book">About the book</a>
+            </div>
+          </div>
+        </li>
+        <li class="fut">
+          <span class="ly">2027</span><span class="lm m m-inf" aria-hidden="true"></span>
+          <div class="lc">
+            <p class="meta">Forthcoming</p>
+            <h4><cite>JFK Inside Job: A Retrospective</cite></h4>
+            <p>Expected February–March 2027, by the author’s estimate.</p>
+          </div>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -311,7 +329,7 @@
     <div class="wrap find-grid">
       <img class="find-cover" src="assets/covers/the-secret-murder-of-brian-jones-480.jpg" width="480" height="719" loading="lazy" alt="Cover of The Secret Murder of Brian Jones.">
       <div>
-        <p class="eyebrow">Dawn, July 3, 1969</p>
+        <p class="eyebrow"><span class="m m-later" aria-hidden="true"></span>Dawn, July 3, 1969 · remembered later</p>
         <h2 id="find-title">The first officer remembered staying with the body until dawn. The book begins there.</h2>
         <p><cite>The Secret Murder of Brian Jones</cite>, MainSpring Books, 2025.</p>
         <ul class="buy">
@@ -332,6 +350,6 @@
   </div>
 </footer>
 <script src="assets/js/night.js" defer></script>
-<script src="assets/js/film.js?v=rev-20261205" defer></script>
+<script src="assets/js/film.js?v=v3-20261205" defer></script>
 </body>
 </html>
